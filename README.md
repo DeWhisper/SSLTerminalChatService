@@ -15,4 +15,5 @@ Certificates and keys are automatically generated at runtime.
 Run the prebuild JAR:
 
 ```bash
+
 java -jar SilentKey.jar
